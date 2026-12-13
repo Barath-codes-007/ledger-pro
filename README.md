@@ -279,4 +279,4 @@ Python Developer | Web Developer
 
 ## License
 
-MIT License — free to use, modify and distribute.
+MIT License — free to use, modify and distribute. See [LICENSE](./LICENSE) and [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
